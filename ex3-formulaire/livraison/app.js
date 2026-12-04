@@ -1,5 +1,8 @@
 // Affiche les pages du site à partir des blocs saisis dans le back-office.
 
+// Address of the back-office API.
+const ADRESSE_API = 'https://nicolaspineau.github.io/velocite-api/';
+
 // Valeurs de repli des libellés du formulaire, quand l'API ne les fournit pas (EF-07).
 const REPLIS = {
   titre: 'Contactez-nous',
@@ -89,7 +92,7 @@ async function lireJson(adresse) {
 // Affiche une page : chaque bloc de l'API devient une section, dans l'ordre.
 async function afficherPage(id) {
   try {
-    const donnees = await lireJson(`api/pages/${id}.json`);
+    const donnees = await lireJson(`${ADRESSE_API}pages/${id}.json`);
     document.title = `${donnees.titre} — VéloCité`;
     for (const lien of menu.children) {
       lien.toggleAttribute('aria-current', lien.dataset.id === id);
@@ -104,7 +107,7 @@ async function afficherPage(id) {
 }
 
 async function demarrer() {
-  const { pages } = await lireJson('api/menu.json');
+  const { pages } = await lireJson(`${ADRESSE_API}menu.json`);
   for (const { id, libelle } of pages) {
     const lien = creer('a', '', libelle);
     lien.href = `#${id}`;

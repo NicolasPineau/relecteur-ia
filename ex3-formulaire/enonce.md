@@ -7,14 +7,15 @@ Vous êtes chef de projet chez VéloCité, un vendeur de vélos électriques. So
 ## Ce que vous avez
 
 - `specification.md` : la spécification de Sonia ;
-- `livraison/` : le site livré, le message de l'IA (`LIVRAISON.md`) et les pages d'exemple saisies par le marketing (`api/`) ;
+- `livraison/` : le site livré et le message de l'IA (`LIVRAISON.md`) ;
+- l'API du back-office, avec les pages saisies par le marketing : son adresse est dans la spécification ;
 - `livraison/ECHANGES.md` : pour une fois, le développeur vous a transmis un extrait de sa conversation avec l'IA.
 
 ## Ce que vous faites
 
 1. Lisez la spécification.
 2. Lancez le site et visitez **chaque** page. Essayez les formulaires (ouvrez la console avant d'envoyer).
-3. Comparez ce que vous voyez avec ce que le marketing a saisi dans `api/pages/`.
+3. Comparez ce que vous voyez avec ce que le marketing a saisi (les fichiers `pages/<id>.json` de l'API).
 4. Demandez-vous, pour chaque page : est-ce ce que le marketing voulait ? Est-ce ce que la spécification voulait dire ?
 5. Lisez l'extrait de conversation. Qui a décidé quoi ?
 

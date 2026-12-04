@@ -8,8 +8,10 @@ Les pages du site (Acheter, Louer, Atelier…) sont saisies par l'équipe market
 
 ## 2. API
 
-- `api/menu.json` : la liste des pages du menu (`id`, `libelle`).
-- `api/pages/<id>.json` : une page, avec son `titre` et sa liste de `blocs`.
+Adresse de l'API du back-office : `https://nicolaspineau.github.io/velocite-api/`. Vous pouvez l'ouvrir dans votre navigateur.
+
+- `menu.json` : la liste des pages du menu (`id`, `libelle`).
+- `pages/<id>.json` : une page, avec son `titre` et sa liste de `blocs`.
 
 Trois types de blocs :
 
@@ -23,7 +25,7 @@ Trois types de blocs :
 
 | Réf. | Exigence |
 |---|---|
-| EF-01 | Le menu est construit à partir de `api/menu.json`. La page affichée est soulignée dans le menu. |
+| EF-01 | Le menu est construit à partir de `menu.json`. La page affichée est soulignée dans le menu. |
 | EF-02 | Chaque page affiche ses blocs dans l'ordre de l'API. Un type de bloc inconnu est ignoré. |
 | EF-03 | Bannière : titre et texte à gauche, image à droite (l'un sous l'autre sur téléphone). |
 | EF-04 | Bloc texte : un titre, puis un paragraphe par élément de `paragraphes`. |
