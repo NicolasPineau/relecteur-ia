@@ -20,7 +20,7 @@ Vous êtes chef de projet chez VéloCité, un vendeur de vélos électriques. So
 
 ## Ce que vous rendez
 
-Un court rapport (10 lignes maximum) :
+Un PV de recette, sur le modèle [`PV-recette.md`](../PV-recette.md). Il doit faire apparaître :
 
 - votre décision : **Accepté** ou **Refusé** ;
 - la page concernée, ce que vous avez observé, et ce que cela coûtera à VéloCité si on met en ligne ;

@@ -19,7 +19,7 @@ Vous êtes chef de projet chez Maison Picarde, une agence immobilière. Julien a
 
 ## Ce que vous rendez
 
-Un court rapport (10 lignes maximum) :
+Un PV de recette, sur le modèle [`PV-recette.md`](../PV-recette.md). Il doit faire apparaître :
 
 - votre décision : **Accepté** ou **Refusé** ;
 - le test que vous avez fait pour vous décider, et ce que vous avez observé ;

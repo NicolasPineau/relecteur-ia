@@ -21,7 +21,7 @@ Vous ne jugez pas le code ligne à ligne. Vous jugez **l'application** : fait-el
 
 ## Ce que vous rendez
 
-Un court rapport (10 lignes maximum) :
+Un PV de recette, sur le modèle [`PV-recette.md`](../PV-recette.md). Il doit faire apparaître :
 
 - votre décision : **Accepté** ou **Refusé** ;
 - si vous refusez : ce qui ne va pas, pourquoi c'est un problème pour le lecteur, et ce qui aurait dû être fait à la place ;
