@@ -9,7 +9,8 @@ Vous ne jugez pas le code ligne à ligne. Vous jugez **l'application** : fait-el
 ## Ce que vous avez
 
 - `specification.md` : la spécification de Claire ;
-- `livraison/` : le site livré, avec le message de l'IA (`LIVRAISON.md`) et les données d'exemple de l'API (`api/bulletin.json`).
+- `livraison/` : le site livré, avec le message de l'IA (`LIVRAISON.md`) ;
+- l'API du partenaire météo : son adresse est dans la spécification.
 
 ## Ce que vous faites
 

@@ -1,6 +1,6 @@
 // Affiche le bulletin météo de la semaine à partir de l'API.
 
-const ADRESSE_API = 'api/bulletin.json';
+const ADRESSE_API = 'https://nicolaspineau.github.io/meteonord-api/bulletin.json';
 
 const conteneurBlocs = document.getElementById('blocs');
 const message = document.getElementById('message');

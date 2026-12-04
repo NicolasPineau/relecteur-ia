@@ -14,7 +14,7 @@ Dans chaque exercice, une IA a livré une application à partir d’une spécifi
 
 1. Lisez l’énoncé, puis la spécification (`specification.md`) de l’exercice.
 2. Ouvrez le site livré avec le lien ci-dessus : rien à installer.
-3. Les fichiers de la livraison (code, message de l’IA, réponses de l’API dans `api/`) sont dans le dossier `livraison/` de chaque exercice.
+3. Les fichiers de la livraison (code, message de l’IA) sont dans le dossier `livraison/` de chaque exercice. Les données viennent d’une API : son adresse est dans la spécification.
 4. Pour modifier une réponse de l’API et voir ce que fait le site (exercice 2) : clonez le dépôt, modifiez le fichier JSON, puis lancez `npx serve` dans le dossier `livraison/`. Un double-clic sur `index.html` ne suffit pas : le navigateur bloque `fetch` sur un fichier local.
 
 Ce que vous rendez est décrit à la fin de chaque énoncé.

@@ -8,7 +8,7 @@ MétéoNord publie chaque samedi un bulletin pour la semaine à venir. Le conten
 
 ## 2. Source des données
 
-- Une seule adresse : `api/bulletin.json` (voir l'exemple fourni).
+- Une seule adresse : `https://nicolaspineau.github.io/meteonord-api/bulletin.json` (ouvrez-la dans votre navigateur pour voir le bulletin de la semaine).
 - Le bulletin contient un nom de région, la semaine couverte, une date de mise à jour et une liste de **blocs**.
 - Chaque bloc contient : un identifiant, un titre, une image (graphique ou carte) et un commentaire. Le commentaire est rédigé par un météorologue **pour expliquer l'image** qu'il accompagne.
 - Le partenaire envoie en général une vingtaine de blocs. Leur nombre peut varier d'une semaine à l'autre.
