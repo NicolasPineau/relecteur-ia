@@ -21,9 +21,9 @@ Remplacer l'ancienne page d'accueil par une page qui met les biens en avant dès
 
 ## 3. Annexe — API
 
-L'équipe back fournit deux types de réponses (exemples dans `api/`) :
+L'équipe back fournit deux types de réponses, à l'adresse `https://nicolaspineau.github.io/maisonpicarde-api/` (environnement de recette : `https://nicolaspineau.github.io/maisonpicarde-api/recette/`) :
 
-**`api/accueil.json`** : les contenus de la page d'accueil.
+**`accueil.json`** : les contenus de la page d'accueil.
 
 | Champ | Description |
 |---|---|
@@ -31,7 +31,7 @@ L'équipe back fournit deux types de réponses (exemples dans `api/`) :
 | `sousTitre` | La phrase sous le titre. |
 | `ctas` | Les appels à l'action de la page : pour chacun, un `libelle` et une `action` (adresse de l'API à appeler). Les libellés sont saisis par l'équipe commerciale dans le back-office, qui peut les modifier à tout moment. |
 
-**`api/biens-….json`** : une liste de biens.
+**`biens-….json`** : une liste de biens.
 
 | Champ | Description |
 |---|---|

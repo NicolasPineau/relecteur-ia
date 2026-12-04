@@ -14,7 +14,6 @@ Dans chaque exercice, une IA a livré une application à partir d’une spécifi
 
 1. Lisez l’énoncé, puis la spécification (`specification.md`) de l’exercice.
 2. Ouvrez le site livré avec le lien ci-dessus : rien à installer.
-3. Les fichiers de la livraison (code, message de l’IA) sont dans le dossier `livraison/` de chaque exercice. Les données viennent d’une API : pour l’exercice 1, son adresse est dans la spécification ; pour les exercices 2 et 3, ses réponses sont dans `livraison/api/`.
-4. Pour modifier une réponse de l’API et voir ce que fait le site (exercice 2) : clonez le dépôt, modifiez le fichier JSON, puis lancez `npx serve` dans le dossier `livraison/`. Un double-clic sur `index.html` ne suffit pas : le navigateur bloque `fetch` sur un fichier local.
+3. Les fichiers de la livraison (code, message de l’IA) sont dans le dossier `livraison/` de chaque exercice. Les données viennent d’une API : pour les exercices 1 et 2, ses adresses sont dans la spécification ; pour l’exercice 3, ses réponses sont dans `livraison/api/`.
 
 Vous rendez un **PV de recette** par exercice : copiez le modèle [`PV-recette.md`](PV-recette.md) et remplissez-le. Ce qu’il doit contenir est précisé à la fin de chaque énoncé.

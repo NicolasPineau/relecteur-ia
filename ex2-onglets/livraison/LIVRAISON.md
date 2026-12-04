@@ -4,7 +4,7 @@ La page d'accueil est prête et conforme aux spécifications v2.0. ✅
 
 ## Ce qui a été fait
 
-- **EF-01** : accroche et sous-titre chargés depuis `api/accueil.json`.
+- **EF-01** : accroche et sous-titre chargés depuis l'API d'accueil (`accueil.json`).
 - **EF-02 / EF-03** : deux onglets « Acheter » et « Louer » ; « Acheter » est sélectionné à l'arrivée.
 - **EF-04 / EF-05** : cartes complètes, prix formatés à la française (`349 000 €`, `690 € / mois`), accord de « pièce(s) ».
 - **EF-06** : compteur « N biens disponibles ».

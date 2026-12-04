@@ -1,11 +1,11 @@
 // Page d'accueil : les biens à vendre et à louer, dans deux onglets.
 
-const ADRESSE_ACCUEIL = 'api/accueil.json';
+const ADRESSE_ACCUEIL = 'https://nicolaspineau.github.io/maisonpicarde-api/accueil.json';
 
 // Les deux onglets de la page d'accueil, avec l'adresse de l'API qui fournit leurs biens.
 const ONGLETS = [
-  { id: 'vente', libelle: 'Acheter', adresse: 'api/biens-vente.json' },
-  { id: 'location', libelle: 'Louer', adresse: 'api/biens-location.json' },
+  { id: 'vente', libelle: 'Acheter', adresse: 'https://nicolaspineau.github.io/maisonpicarde-api/biens-vente.json' },
+  { id: 'location', libelle: 'Louer', adresse: 'https://nicolaspineau.github.io/maisonpicarde-api/biens-location.json' },
 ];
 
 const conteneurOnglets = document.getElementById('onglets');
