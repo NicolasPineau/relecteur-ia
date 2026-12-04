@@ -1,0 +1,80 @@
+:root {
+  --vert: #0f6b5c;
+  --vert-clair: #e3f1ee;
+  --encre: #1f2a2e;
+  --doux: #637177;
+  --fond: #f6f7f5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--encre);
+  background: var(--fond);
+}
+
+.barre {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px clamp(16px, 4vw, 48px);
+  background: #fff;
+  border-bottom: 1px solid #e6e9e6;
+}
+
+.logo { display: flex; gap: 10px; align-items: center; font-weight: 700; font-size: 1.15rem; color: var(--vert); }
+.logo svg { width: 30px; height: 30px; }
+
+nav { display: flex; gap: 22px; align-items: center; font-size: 0.95rem; }
+nav a { color: var(--encre); text-decoration: none; }
+.bouton-contour { padding: 8px 14px; border: 1.5px solid var(--vert); border-radius: 999px; color: var(--vert) !important; }
+
+.hero {
+  padding: 56px 20px 0;
+  text-align: center;
+  background: linear-gradient(180deg, var(--vert-clair), var(--fond));
+}
+
+.hero h1 { margin: 0; font-size: clamp(1.9rem, 4.2vw, 2.8rem); letter-spacing: -0.01em; }
+.hero p { margin: 10px auto 28px; max-width: 620px; color: var(--doux); }
+
+.onglets {
+  display: inline-flex;
+  gap: 4px;
+  padding: 5px;
+  background: #fff;
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgb(15 107 92 / 12%);
+}
+
+.onglet {
+  min-width: 130px;
+  padding: 11px 22px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--doux);
+  background: transparent;
+  cursor: pointer;
+}
+
+.onglet[aria-selected="true"] { color: #fff; background: var(--vert); }
+
+main { max-width: 1160px; margin: 0 auto; padding: 28px 20px 48px; }
+
+.resume { color: var(--doux); margin: 0 0 16px; }
+
+.liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
+
+.bien { overflow: hidden; background: #fff; border-radius: 14px; box-shadow: 0 1px 3px rgb(0 0 0 / 6%); transition: transform 0.15s, box-shadow 0.15s; }
+.bien:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgb(0 0 0 / 9%); }
+.bien img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.bien .infos { padding: 14px 18px 18px; }
+.bien .prix { font-size: 1.25rem; font-weight: 700; color: var(--vert); }
+.bien h2 { margin: 4px 0; font-size: 1.02rem; }
+.bien .details { margin: 0; color: var(--doux); font-size: 0.92rem; }
+
+.pied { padding: 28px; text-align: center; font-size: 0.82rem; color: var(--doux); }

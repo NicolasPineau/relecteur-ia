@@ -1,0 +1,34 @@
+{
+  "id": "atelier",
+  "titre": "Atelier",
+  "menu": "Atelier",
+  "blocs": [
+    {
+      "type": "banniere",
+      "titre": "Un atelier qui connaît votre vélo",
+      "texte": "Révision, batterie, freins : nos mécaniciens interviennent sur toutes les marques, souvent dans la journée.",
+      "image": "images/atelier.svg"
+    },
+    {
+      "type": "texte",
+      "titre": "Nos forfaits",
+      "paragraphes": [
+        "Révision complète : 79 €.",
+        "Diagnostic batterie : 25 €, offert si vous faites la réparation chez nous."
+      ]
+    },
+    {
+      "type": "formulaire",
+      "titre": "",
+      "introduction": "",
+      "libelles": {
+        "nom": "",
+        "email": "",
+        "telephone": "",
+        "message": ""
+      },
+      "bouton": "",
+      "destinataire": ""
+    }
+  ]
+}

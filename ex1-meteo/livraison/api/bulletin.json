@@ -1,0 +1,127 @@
+{
+  "bulletin": "Hauts-de-France",
+  "semaine": "du lundi 7 au dimanche 13 décembre",
+  "misAJour": "2026-12-06T17:30:00+01:00",
+  "blocs": [
+    {
+      "id": "bloc-01",
+      "titre": "Températures à Lille",
+      "image": "images/bloc-01.svg",
+      "commentaire": "Douceur en début de semaine, jusqu’à 12 °C mercredi. La chute est nette à partir de jeudi : les minimales passent sous zéro samedi matin, premières gelées de la saison sur la métropole."
+    },
+    {
+      "id": "bloc-02",
+      "titre": "Températures à Amiens",
+      "image": "images/bloc-02.svg",
+      "commentaire": "Même scénario qu’à Lille avec un degré de plus en journée. Samedi, −2 °C au lever du jour : prudence sur les routes secondaires de la Somme."
+    },
+    {
+      "id": "bloc-03",
+      "titre": "Pluie attendue à Lille",
+      "image": "images/bloc-03.svg",
+      "commentaire": "Le gros de la pluie tombe mercredi avec 14 mm, soit un cinquième des normales de décembre en une seule journée. Le week-end s’annonce sec."
+    },
+    {
+      "id": "bloc-04",
+      "titre": "Pluie attendue sur le littoral",
+      "image": "images/bloc-04.svg",
+      "commentaire": "Le littoral prend plus cher : 18 mm mercredi à Boulogne-sur-Mer. Les averses persistent jeudi derrière le front, puis tout s’arrête vendredi."
+    },
+    {
+      "id": "bloc-05",
+      "titre": "Vent moyen et rafales sur la côte",
+      "image": "images/bloc-05.svg",
+      "commentaire": "Mercredi, les rafales franchissent la barre des 100 km/h sur la Côte d’Opale. Le seuil de vigilance orange est atteint en milieu de journée : traversées en ferry perturbées."
+    },
+    {
+      "id": "bloc-06",
+      "titre": "Vent dans les terres",
+      "image": "images/bloc-06.svg",
+      "commentaire": "Dans les terres, le vent reste sous les seuils de vigilance, avec des pointes à 75 km/h mercredi. Attention tout de même aux branches sur les routes forestières de l’Aisne."
+    },
+    {
+      "id": "bloc-07",
+      "titre": "Ensoleillement",
+      "image": "images/bloc-07.svg",
+      "commentaire": "Une semaine en deux temps : à peine une heure de soleil cumulée mardi et mercredi, puis un week-end lumineux, avec près de 7 heures dimanche, presque le maximum possible en décembre."
+    },
+    {
+      "id": "bloc-08",
+      "titre": "Humidité de l’air",
+      "image": "images/bloc-08.svg",
+      "commentaire": "L’air reste saturé tant que la perturbation est là. La baisse du week-end, liée à l’air froid et sec venu du continent, rendra les sensations plus vives qu’au thermomètre."
+    },
+    {
+      "id": "bloc-09",
+      "titre": "Température ressentie à Lille",
+      "image": "images/bloc-09.svg",
+      "commentaire": "L’écart entre mesure et ressenti atteint 8 °C samedi : le vent de nord-est, même faible, transforme 5 °C en −3 °C ressentis. Sortez les bonnets."
+    },
+    {
+      "id": "bloc-10",
+      "titre": "Indice de pollution (ATMO)",
+      "image": "images/bloc-10.svg",
+      "commentaire": "Le vent et la pluie nettoient l’air en milieu de semaine. Avec l’anticyclone du week-end et le froid, les polluants restent piégés près du sol : l’indice atteint « mauvais » dimanche."
+    },
+    {
+      "id": "bloc-11",
+      "titre": "Hauteur des vagues à Dunkerque",
+      "image": "images/bloc-11.svg",
+      "commentaire": "La mer grossit avec le vent : plus de 3,5 m mercredi au large de Dunkerque. Les sorties en mer de plaisance sont à proscrire jusqu’à jeudi."
+    },
+    {
+      "id": "bloc-12",
+      "titre": "Température de la mer",
+      "image": "images/bloc-12.svg",
+      "commentaire": "La mer perd doucement ses degrés, sans à-coup : elle reste plus chaude que l’air, ce qui adoucit un peu les nuits sur le littoral par rapport à l’intérieur."
+    },
+    {
+      "id": "bloc-13",
+      "titre": "Risque de verglas",
+      "image": "images/bloc-13.svg",
+      "commentaire": "Le risque grimpe en fin de semaine, quand l’humidité laissée par la pluie rencontre les premières gelées. Samedi matin est le moment le plus délicat."
+    },
+    {
+      "id": "bloc-14",
+      "titre": "Précipitations : comparaison avec les normales",
+      "image": "images/bloc-14.svg",
+      "commentaire": "En cumul, la semaine apporte 32 mm, deux fois la normale. Mais tout tombe en trois jours : les sols, déjà gorgés d’eau, ne pourront pas tout absorber."
+    },
+    {
+      "id": "bloc-15",
+      "titre": "Pression atmosphérique",
+      "image": null,
+      "commentaire": "La courbe plonge de 22 hPa entre lundi et mercredi : c’est la signature de la dépression qui traverse la Manche. La remontée tout aussi rapide annonce le retour de l’anticyclone pour le week-end."
+    },
+    {
+      "id": "bloc-16",
+      "titre": "Niveau de la Somme à Abbeville",
+      "image": "images/bloc-16.svg",
+      "commentaire": "Le fleuve réagit avec un jour de retard sur la pluie : pic vendredi à 2,4 m, juste sous le seuil de vigilance. Pas d’inquiétude, mais une surveillance renforcée."
+    },
+    {
+      "id": "bloc-17",
+      "titre": "Pollens",
+      "image": "images/bloc-17.svg",
+      "commentaire": "Rien à signaler pour les allergiques : en décembre, seuls quelques pollens de noisetier précoces sont détectés les jours secs."
+    },
+    {
+      "id": "bloc-18",
+      "titre": "Indice UV",
+      "image": "images/bloc-18.svg",
+      "commentaire": "Indice UV au plus bas, comme toujours à cette saison : aucune protection nécessaire, même par grand soleil ce week-end."
+    },
+    {
+      "id": "bloc-19",
+      "titre": "Consommation d’électricité prévue",
+      "image": "images/bloc-19.svg",
+      "commentaire": "Le froid du week-end pousse la consommation nationale vers 71 GW samedi soir. Rien d’exceptionnel pour décembre, mais RTE recommande de décaler les usages entre 18 h et 20 h."
+    },
+    {
+      "id": "bloc-20",
+      "titre": "Neige sur les hauteurs de l’Avesnois",
+      "image": "images/bloc-20.svg",
+      "commentaire": "Quelques flocons possibles vendredi sur les hauteurs du sud de l’Avesnois, au moment où l’air froid arrive et que les dernières averses s’attardent. Pas de tenue au sol attendue."
+    }
+  ]
+}
